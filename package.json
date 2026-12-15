@@ -23,7 +23,7 @@
     "uuid": "14.0.3",
     "vue": "^3.5.13",
     "vue-router": "^5.0.0",
-    "vuefire": "3.2.3"
+    "vuefire": "3.3.0"
   },
   "devDependencies": {
     "@sentry/wizard": "10.0.0",
